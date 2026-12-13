@@ -1,9 +1,13 @@
 import Script from "next/script";
+import { Bricolage_Grotesque, Mukta } from "next/font/google";
 import "./globals.css";
 
+// Downloaded at build time and served from this site.
+const head = Bricolage_Grotesque({ subsets: ["latin"], variable: "--font-head", display: "swap" });
+const hindi = Mukta({ subsets: ["latin", "devanagari"], weight: ["500", "800"], variable: "--font-hindi", display: "swap" });
+
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://aapkokyalagtahai.com";
-// Unset until AdSense (or whichever network) approves the site — see
-// components/AdSlotCard.js, which no-ops in the feed until this is set too.
+// Unset until AdSense approves the site.
 const adsenseClientId = process.env.NEXT_PUBLIC_ADSENSE_CLIENT_ID;
 // Google Analytics 4 measurement id (G-XXXXXXXXXX); no tag is loaded without it.
 const gaId = process.env.NEXT_PUBLIC_GA_ID;
@@ -53,15 +57,12 @@ export const viewport = {
   width: "device-width",
   initialScale: 1,
   viewportFit: "cover",
-  themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#fcfcfb" },
-    { media: "(prefers-color-scheme: dark)", color: "#1a1a19" },
-  ],
+  themeColor: "#fff6e6",
 };
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en">
+    <html lang="en" className={`${head.variable} ${hindi.variable}`}>
       <body className="font-sans min-h-screen">
         {children}
         {gaId && (

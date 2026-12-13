@@ -1,4 +1,4 @@
-import { notFound } from "next/navigation";
+import { notFound, permanentRedirect } from "next/navigation";
 import Link from "next/link";
 import { db } from "@/lib/db";
 import { findCategory, CATEGORIES } from "@/lib/categories";
@@ -48,6 +48,7 @@ const RECENT_COUNT = 60;
 export default async function CategoryPage({ params }) {
   const category = findCategory(params.cat);
   if (!category) notFound();
+  if (category.topic) permanentRedirect(`/${category.id}`);
 
   const [posts, digestGroups] = await Promise.all([
     getPosts(category.id),

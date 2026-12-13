@@ -1,6 +1,5 @@
 /** @type {import('tailwindcss').Config} */
 module.exports = {
-  darkMode: ["class", '[data-theme="dark"]'],
   content: [
     "./app/**/*.{js,jsx}",
     "./components/**/*.{js,jsx}",
@@ -21,19 +20,14 @@ module.exports = {
         grid: "var(--gridline)",
       },
       fontFamily: {
-        sans: [
-          "system-ui",
-          "-apple-system",
-          "Segoe UI",
-          "sans-serif",
-        ],
+        sans: ["var(--font-head)", "var(--font-hindi)", "system-ui", "sans-serif"],
       },
       borderRadius: {
         card: "22px",
         sheet: "22px 22px 0 0",
       },
       boxShadow: {
-        card: "0 20px 45px rgba(11,11,11,0.16), 0 2px 8px rgba(11,11,11,0.08)",
+        card: "5px 5px 0 #1b1330",
       },
     },
   },

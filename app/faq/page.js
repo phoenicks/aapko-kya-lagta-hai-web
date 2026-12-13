@@ -17,11 +17,11 @@ export const metadata = {
 const FAQS = [
   {
     q: "What is Aapko Kya Lagta Hai?",
-    a: "Aapko Kya Lagta Hai — literally “what do you think” — is a daily photo-and-question voting site. A new image and question drop every day across six categories (Campus & Hostel Life, Streetwear & Fits, Street Food & Chai, Pop Culture & OTT, Reels & Content, Startup & Hustle). You vote 👍 or 👎 and see how the crowd is leaning.",
+    a: "Aapko Kya Lagta Hai — literally “what do you think” — is a voting site in Hindi and English. It has six topics (Red Flag or Green Flag, Would You Rather, This or That, Hot Takes, Rate My Outfit and Debate Topics) plus daily photo debates. You pick a side and see how others voted.",
   },
   {
     q: "How does voting work?",
-    a: "Each debate is one photo and one yes/no-shaped question. Tap 👍 to agree or 👎 to disagree. You can change your vote on the same debate, but each anonymous visitor's vote is only counted once per debate.",
+    a: "Each question has two choices. Tap a button or swipe the card: right for the right-hand button, left for the left-hand one. You can change your vote, and each anonymous visitor is counted once per question.",
   },
   {
     q: "Do I need an account to vote or comment?",
@@ -33,7 +33,7 @@ const FAQS = [
   },
   {
     q: "What languages is it available in?",
-    a: "Every debate prompt is written in English and Hindi side by side, and the interface has an EN/हिं toggle.",
+    a: "Every question is written in English and Hindi, and a button at the top switches which one is shown first.",
   },
   {
     q: "How often are new debates added?",

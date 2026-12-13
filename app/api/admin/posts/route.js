@@ -60,7 +60,7 @@ export async function PATCH(request) {
     update.category = body.category;
   }
 
-  if (body.imageUrl !== undefined) {
+  if (body.imageUrl) {
     const v = body.imageUrl.toString().trim();
     if (!/^https:\/\//i.test(v)) {
       return NextResponse.json({ error: "Image URL must start with https://" }, { status: 400 });

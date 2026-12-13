@@ -21,12 +21,12 @@ export default function AboutPage() {
           <div className="mt-8 space-y-5 text-sm leading-relaxed text-ink-secondary">
             <p>
               <strong className="text-ink-primary">Aapko Kya Lagta Hai</strong> — literally,
-              &ldquo;what do you think&rdquo; — is a daily dose of red flags, cursed rooms,
-              fit checks, and AI chaos. One photo, one question, two buttons. Swipe 👍 or 👎
-              and see if the internet agrees with you.
+              &ldquo;what do you think&rdquo; — is a place for red flags, would-you-rathers,
+              hot takes and fit checks. One question, two buttons. Pick a side
+              and see if others agree with you.
             </p>
             <p>
-              New debates land every day across six categories — Campus &amp; Hostel Life,
+              Start with any of the six topic pages. New photo debates also land every day across six categories — Campus &amp; Hostel Life,
               Streetwear &amp; Fits, Street Food &amp; Chai, Pop Culture &amp; OTT, Reels &amp;
               Content, and Startup &amp; Hustle — because that&rsquo;s roughly the full range
               of things worth arguing about at 1am with your group chat.

@@ -29,8 +29,8 @@ export async function POST(request) {
   }
 
   const category = findCategory(existing.category);
-  if (!category) {
-    return NextResponse.json({ error: `Unknown category "${existing.category}"` }, { status: 400 });
+  if (!category?.query) {
+    return NextResponse.json({ error: `No photo search for "${existing.category}"` }, { status: 400 });
   }
 
   const image = await fetchImageForQuery(category.query);

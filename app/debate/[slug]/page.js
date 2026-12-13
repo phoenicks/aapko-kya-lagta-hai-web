@@ -2,6 +2,7 @@ import { notFound } from "next/navigation";
 import { db } from "@/lib/db";
 import { findCategory } from "@/lib/categories";
 import { computeVerdict } from "@/lib/verdict";
+import { findQuestion } from "@/lib/topics";
 import AppShell from "@/components/AppShell";
 import DebateVoter from "@/components/DebateVoter";
 import CommentSection from "@/components/CommentSection";
@@ -59,15 +60,15 @@ export async function generateMetadata({ params }) {
     openGraph: {
       type: "article",
       title: `${post.prompt_en} — Aapko Kya Lagta Hai`,
-      description: "Vote 👍 or 👎 and see how the crowd feels.",
+      description: "Vote and see how the crowd feels.",
       url,
-      images: [{ url: post.image_url }],
+      ...(post.image_url ? { images: [{ url: post.image_url }] } : {}),
       section: category?.label_en,
     },
     twitter: {
-      card: "summary_large_image",
+      card: post.image_url ? "summary_large_image" : "summary",
       title: `${post.prompt_en} — Aapko Kya Lagta Hai`,
-      images: [post.image_url],
+      ...(post.image_url ? { images: [post.image_url] } : {}),
     },
   };
 }
@@ -87,14 +88,14 @@ export default async function DebatePage({ params }) {
   // vote-split bar (DebateVoter/SplitBar) only reveals itself after a real
   // visitor taps a vote button, so without this a debate could have 2,000
   // votes and still show a crawler nothing quotable.
-  const { total, text: verdictText } = computeVerdict(post.up_count, post.down_count);
+  const { total, text: verdictText } = computeVerdict(post.up_count, post.down_count, findQuestion(post.id) || {});
 
   const discussionJsonLd = {
     "@context": "https://schema.org",
     "@type": "DiscussionForumPosting",
     headline: post.prompt_en,
     alternativeHeadline: post.prompt_hi,
-    image: post.image_url,
+    ...(post.image_url ? { image: post.image_url } : {}),
     datePublished: post.created_at,
     url,
     interactionStatistic: [
@@ -131,7 +132,7 @@ export default async function DebatePage({ params }) {
       answerCount: 1,
       acceptedAnswer: {
         "@type": "Answer",
-        text: `${verdictText}, out of ${total} votes.`,
+        text: `${verdictText}, out of ${total} vote${total === 1 ? "" : "s"}.`,
         upvoteCount: post.up_count || 0,
       },
     },
@@ -156,10 +157,10 @@ export default async function DebatePage({ params }) {
         <p className="max-w-md mx-auto px-4 sm:px-0 mt-2 text-center text-xs text-ink-muted">
           {total === 0
             ? "Be the first to judge this one."
-            : `${total} people have judged this so far — ${verdictText}.`}
+            : `${total} ${total === 1 ? "person has" : "people have"} judged this so far — ${verdictText}.`}
         </p>
         <CommentSection postId={post.id} initialComments={comments} />
-        <DebateGrid posts={morePosts} heading="More in this category" />
+        <DebateGrid posts={morePosts} heading={findQuestion(post.id) ? "More like this" : "More in this category"} />
         <Footer />
       </main>
     </AppShell>

@@ -289,7 +289,7 @@ export default function AdminDashboard() {
                   <tr key={post.id} className="border-t" style={{ borderColor: "var(--border)" }}>
                     <td className="p-3">
                       {/* eslint-disable-next-line @next/next/no-img-element */}
-                      <img src={post.image_url} alt="" className="w-12 h-16 object-cover rounded-lg" />
+                      <img src={post.image_url || undefined} alt="" className="w-12 h-16 object-cover rounded-lg" />
                     </td>
                     <td className="p-3 max-w-xs">
                       <a

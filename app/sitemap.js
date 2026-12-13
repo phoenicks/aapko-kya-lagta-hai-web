@@ -1,6 +1,7 @@
 import { db } from "@/lib/db";
 import { CATEGORIES } from "@/lib/categories";
 import { getDigestGroups } from "@/lib/digest";
+import { TOPICS } from "@/lib/topics";
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://aapkokyalagtahai.com";
 
@@ -24,6 +25,11 @@ export default async function sitemap() {
 
   const staticEntries = [
     { url: siteUrl, changeFrequency: "hourly", priority: 1 },
+    ...TOPICS.map((t) => ({
+      url: `${siteUrl}/${t.id}`,
+      changeFrequency: "daily",
+      priority: 0.9,
+    })),
     ...CATEGORIES.map((c) => ({
       url: `${siteUrl}/category/${c.id}`,
       changeFrequency: "daily",

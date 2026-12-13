@@ -1,0 +1,426 @@
+[
+ {
+  "id": "red-flag-green-flag",
+  "emoji": "🚩",
+  "title": "Red Flag or Green Flag?",
+  "short": "Red Flag",
+  "hi": "रेड फ्लैग या ग्रीन फ्लैग",
+  "color": "#ff3d8b",
+  "yes": "💚 Green",
+  "no": "🚩 Red",
+  "description": "Red flag or green flag questions in Hindi and English. Vote on 10 everyday situations and see what everyone else thinks.",
+  "answer": "A red flag is a sign that something may be a problem in a friendship or relationship. A green flag is a sign that it is healthy. Hindi mein: red flag matlab khatre ki nishani, green flag matlab sab sahi. Vote below and see where people draw the line.",
+  "faq": [
+   [
+    "What does red flag mean in Hindi?",
+    "Red flag ka matlab hai khatre ki nishani: koi aadat ya behaviour jo batata hai ki aage dikkat ho sakti hai."
+   ],
+   [
+    "What does green flag mean?",
+    "A green flag is a good sign, like someone who respects your time and listens. Hindi mein: achhi nishani."
+   ]
+  ],
+  "questions": [
+   [
+    "They remember your exam dates",
+    "उन्हें आपकी exam dates याद रहती हैं"
+   ],
+   [
+    "They check your phone “for fun”",
+    "वो “मज़े के लिए” आपका phone check करते हैं"
+   ],
+   [
+    "They reply after 9 hours with a meme",
+    "9 घंटे बाद reply में सिर्फ़ meme"
+   ],
+   [
+    "They are polite to waiters",
+    "वो waiter से तमीज़ से बात करते हैं"
+   ],
+   [
+    "They reply “k” to your long paragraph",
+    "आपके लंबे message का जवाब सिर्फ़ “k”"
+   ],
+   [
+    "They are still friends with their ex",
+    "वो अपने ex के अब भी दोस्त हैं"
+   ],
+   [
+    "They ask if you reached home safely",
+    "वो पूछते हैं कि आप घर safely पहुँचे या नहीं"
+   ],
+   [
+    "They want your passwords as proof of trust",
+    "भरोसे के नाम पर वो आपके password माँगते हैं"
+   ],
+   [
+    "They say sorry without adding “but”",
+    "वो बिना “लेकिन” लगाए sorry बोलते हैं"
+   ],
+   [
+    "They cancel plans at the last minute, every time",
+    "हर बार आख़िरी वक़्त पर plan cancel करते हैं"
+   ]
+  ]
+ },
+ {
+  "id": "would-you-rather",
+  "emoji": "🤔",
+  "title": "Would You Rather (Hindi + English)",
+  "short": "Would You Rather",
+  "hi": "आप क्या चुनोगे",
+  "color": "#ffc93c",
+  "yes": "Second",
+  "no": "First",
+  "description": "Would you rather questions for friends in Hindi and English. Pick one of two and see what the crowd chose.",
+  "answer": "“Would you rather” ka matlab hai: do options mein se aap kya chunoge. Pick one, then dare your group to beat your choice.",
+  "faq": [
+   [
+    "How do you play would you rather?",
+    "Someone reads two choices and everyone has to pick one. No “both”, no “neither”."
+   ],
+   [
+    "Is this good for friends and family?",
+    "Yes. The questions are clean and work in a group chat, on a road trip or at a college get-together."
+   ]
+  ],
+  "questions": [
+   [
+    "Lifetime free chai, or free momos once a week?",
+    "ज़िंदगी भर free चाय, या हफ़्ते में एक बार free momos?",
+    "☕ Chai",
+    "🥟 Momos"
+   ],
+   [
+    "No phone for a week, or no friends for a week?",
+    "एक हफ़्ता बिना phone, या बिना दोस्तों के?",
+    "📵 No phone",
+    "🙅 No friends"
+   ],
+   [
+    "Always 10 minutes late, or always 1 hour early?",
+    "हमेशा 10 minute late, या 1 घंटा पहले?",
+    "⏰ Late",
+    "🐓 Early"
+   ],
+   [
+    "Ace every exam, or ace every interview?",
+    "हर exam में top, या हर interview में?",
+    "📝 Exams",
+    "💼 Interviews"
+   ],
+   [
+    "Read minds, or be invisible?",
+    "लोगों का मन पढ़ना, या गायब हो जाना?",
+    "🧠 Read minds",
+    "👻 Invisible"
+   ],
+   [
+    "Unlimited travel, or unlimited food?",
+    "Unlimited घूमना, या unlimited खाना?",
+    "✈️ Travel",
+    "🍛 Food"
+   ],
+   [
+    "Live without music, or without movies?",
+    "Music के बिना जीना, या movies के बिना?",
+    "🔇 No music",
+    "🎬 No movies"
+   ],
+   [
+    "₹10 lakh today, or ₹1 crore after 10 years?",
+    "आज ₹10 लाख, या 10 साल बाद ₹1 करोड़?",
+    "💵 ₹10L now",
+    "💰 ₹1Cr later"
+   ],
+   [
+    "Fight one giant cockroach, or 100 tiny ones?",
+    "एक विशाल cockroach से लड़ना, या 100 छोटे वालों से?",
+    "🪳 One giant",
+    "🐜 100 tiny"
+   ],
+   [
+    "Only summer forever, or only winter forever?",
+    "हमेशा गर्मी, या हमेशा सर्दी?",
+    "☀️ Summer",
+    "❄️ Winter"
+   ]
+  ]
+ },
+ {
+  "id": "this-or-that",
+  "emoji": "⚡",
+  "title": "This or That Questions",
+  "short": "This or That",
+  "hi": "ये या वो",
+  "color": "#b8f34a",
+  "yes": "Second",
+  "no": "First",
+  "description": "This or that questions for friends. 10 quick picks in Hindi and English with live results.",
+  "answer": "This or That is a quick-fire game: two choices, no thinking, no “both”. Good for friends, college groups and awkward silences.",
+  "faq": [
+   [
+    "How is this or that different from would you rather?",
+    "This or That is faster: two short options and you answer on instinct."
+   ],
+   [
+    "Can I play it with friends?",
+    "Yes. Send the page to your group and compare answers question by question."
+   ]
+  ],
+  "questions": [
+   [
+    "Mountains or beach?",
+    "पहाड़ या beach?",
+    "⛰️ Mountains",
+    "🏖️ Beach"
+   ],
+   [
+    "Voice note or text?",
+    "Voice note या text?",
+    "🎙️ Voice note",
+    "💬 Text"
+   ],
+   [
+    "Maggi or momos?",
+    "Maggi या momos?",
+    "🍜 Maggi",
+    "🥟 Momos"
+   ],
+   [
+    "Night owl or early bird?",
+    "रात वाले या सुबह वाले?",
+    "🦉 Night",
+    "🌅 Morning"
+   ],
+   [
+    "Chai or coffee?",
+    "चाय या coffee?",
+    "🍵 Chai",
+    "☕ Coffee"
+   ],
+   [
+    "iPhone or Android?",
+    "iPhone या Android?",
+    "🍎 iPhone",
+    "🤖 Android"
+   ],
+   [
+    "Movie theatre or OTT at home?",
+    "Theatre या घर पर OTT?",
+    "🍿 Theatre",
+    "📺 OTT"
+   ],
+   [
+    "Biryani with aloo or without?",
+    "आलू वाली बिरयानी या बिना आलू?",
+    "🥔 With aloo",
+    "🍗 Without"
+   ],
+   [
+    "Call or message?",
+    "Call या message?",
+    "📞 Call",
+    "✉️ Message"
+   ],
+   [
+    "Cricket or football?",
+    "Cricket या football?",
+    "🏏 Cricket",
+    "⚽ Football"
+   ]
+  ]
+ },
+ {
+  "id": "hot-takes",
+  "emoji": "🌶️",
+  "title": "Hot Takes & Unpopular Opinions",
+  "short": "Hot Takes",
+  "hi": "गरमा-गरम राय",
+  "color": "#4d5cff",
+  "yes": "👍 Agree",
+  "no": "👎 Nope",
+  "description": "Hot takes and unpopular opinions about food, college, movies and life. Vote and find out if yours is really unpopular.",
+  "answer": "A hot take is an opinion you know will start an argument. Vote to see whether yours is actually unpopular.",
+  "faq": [
+   [
+    "What is a hot take?",
+    "A strong opinion that many people will disagree with, said on purpose to start a debate."
+   ],
+   [
+    "How do I know if my opinion is unpopular?",
+    "Vote on it. The result shows what share of voters agree with you."
+   ]
+  ],
+  "questions": [
+   [
+    "Weddings are too long",
+    "शादियाँ बहुत लंबी होती हैं"
+   ],
+   [
+    "Sequels are usually better",
+    "Sequel अक्सर ज़्यादा अच्छे होते हैं"
+   ],
+   [
+    "Group projects teach nothing",
+    "Group project से कुछ नहीं सीखते"
+   ],
+   [
+    "Monsoon is overrated",
+    "Monsoon overrated है"
+   ],
+   [
+    "Pineapple on pizza is completely valid",
+    "Pizza पर pineapple बिल्कुल सही है"
+   ],
+   [
+    "Cutting chai beats cold coffee. Any day.",
+    "Cold coffee से कटिंग चाय बेहतर। हमेशा।"
+   ],
+   [
+    "Sending reels counts as keeping in touch",
+    "Reels भेजना भी बात करना ही है"
+   ],
+   [
+    "Every 20-year-old needs a side hustle",
+    "हर 20 साल वाले को side hustle चाहिए"
+   ],
+   [
+    "Birthday midnight calls should be banned",
+    "रात 12 बजे वाले birthday call बंद होने चाहिए"
+   ],
+   [
+    "Old Bollywood songs are better than new ones",
+    "नए गानों से पुराने Bollywood गाने बेहतर हैं"
+   ]
+  ]
+ },
+ {
+  "id": "rate-my-outfit",
+  "emoji": "👟",
+  "title": "Rate My Outfit",
+  "short": "Fit Check",
+  "hi": "Outfit को rate करो",
+  "color": "#ffc93c",
+  "yes": "🔥 Pass",
+  "no": "🙈 Fail",
+  "description": "Rate the outfit: pass or fail? Vote on 10 everyday fashion choices and see what others say. No sign-up.",
+  "answer": "Honest crowd, quick verdicts. Tap pass or fail on each look, and submit your own question if you want the crowd to judge yours.",
+  "faq": [
+   [
+    "How do I get my outfit rated?",
+    "Use Submit your own question with a link to your photo. It goes live after a quick review."
+   ],
+   [
+    "Do I need an account?",
+    "No. Voting and submitting work without sign-up."
+   ]
+  ],
+  "questions": [
+   [
+    "Kurta with sneakers",
+    "Sneakers के साथ कुर्ता"
+   ],
+   [
+    "All black in May",
+    "मई में पूरा काला"
+   ],
+   [
+    "Oversized blazer on shorts",
+    "Shorts पर oversized blazer"
+   ],
+   [
+    "Socks with sandals",
+    "Sandal के साथ socks"
+   ],
+   [
+    "Crocs with socks to college",
+    "College में socks के साथ Crocs"
+   ],
+   [
+    "Denim on denim",
+    "Denim के ऊपर denim"
+   ],
+   [
+    "Saree with sneakers",
+    "Sneakers के साथ saree"
+   ],
+   [
+    "Hoodie in 35°C heat",
+    "35°C गर्मी में hoodie"
+   ],
+   [
+    "Sunglasses indoors",
+    "कमरे के अंदर sunglasses"
+   ],
+   [
+    "Matching outfits with your best friend",
+    "Best friend के साथ matching outfit"
+   ]
+  ]
+ },
+ {
+  "id": "debate-topics",
+  "emoji": "🎤",
+  "title": "Debate Topics in Hindi & English",
+  "short": "Debate",
+  "hi": "बहस के विषय",
+  "color": "#b8f34a",
+  "yes": "👍 Haan",
+  "no": "👎 Nah",
+  "description": "Fun debate topics in Hindi and English for college students, each with a live public vote.",
+  "answer": "Fun debate topics for college students, each with a live public vote you can quote in your argument.",
+  "faq": [
+   [
+    "Which debate topic is good for college students?",
+    "Pick one that splits the room, such as whether colleges should ban phones or exams should be open-book."
+   ],
+   [
+    "Can I use these results in a debate?",
+    "Yes, quote them as an online poll of visitors to this site, not as a scientific survey."
+   ]
+  ],
+  "questions": [
+   [
+    "Should exams be open-book?",
+    "क्या exam open-book होने चाहिए?"
+   ],
+   [
+    "Is AI homework help cheating?",
+    "Homework में AI की मदद cheating है?"
+   ],
+   [
+    "Should colleges ban phones?",
+    "क्या college में phone ban होना चाहिए?"
+   ],
+   [
+    "Is work from home better than office?",
+    "क्या office से work from home बेहतर है?"
+   ],
+   [
+    "Should attendance be optional in college?",
+    "क्या college में attendance optional होनी चाहिए?"
+   ],
+   [
+    "Does social media do more harm than good?",
+    "क्या social media से फ़ायदे से ज़्यादा नुकसान है?"
+   ],
+   [
+    "Should schools teach money management?",
+    "क्या school में पैसे संभालना सिखाना चाहिए?"
+   ],
+   [
+    "Are marks a fair measure of talent?",
+    "क्या marks से talent सही पता चलता है?"
+   ],
+   [
+    "Should college students do part-time jobs?",
+    "क्या college students को part-time job करनी चाहिए?"
+   ],
+   [
+    "Is online learning as good as classroom learning?",
+    "क्या online पढ़ाई classroom जितनी अच्छी है?"
+   ]
+  ]
+ }
+]

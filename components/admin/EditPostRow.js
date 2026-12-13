@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { CATEGORIES } from "@/lib/categories";
+import { TOPICS } from "@/lib/topics";
 
 const inputStyle = { background: "var(--chip-bg)", border: "1px solid var(--border)", color: "var(--text-primary)" };
 
@@ -46,6 +47,9 @@ export default function EditPostRow({ post, colSpan, saving, error, onSave, onCa
             className="rounded-xl px-3 py-2 text-sm"
             style={inputStyle}
           >
+            {TOPICS.map((t) => (
+              <option key={t.id} value={t.id}>{t.short}</option>
+            ))}
             {CATEGORIES.map((c) => (
               <option key={c.id} value={c.id}>
                 {c.label_en}

@@ -16,7 +16,7 @@ function easeOutCubic(t) {
 // light text) for use inside InlineResultOverlay, which sits on top of a
 // photo rather than the page background — default false leaves DebateVoter's
 // usage untouched.
-export default function SplitBar({ pctUp, pctDown, total, compact = false }) {
+export default function SplitBar({ pctUp, pctDown, total, compact = false, yes, no }) {
   const { lang } = useLangTheme();
   const t = STR[lang];
   const [display, setDisplay] = useState({ up: 0, down: 0 });
@@ -67,12 +67,12 @@ export default function SplitBar({ pctUp, pctDown, total, compact = false }) {
       </div>
       {!compact && (
         <div className="flex justify-between text-[11px] text-ink-muted mt-1.5">
-          <span>{t.agree}</span>
-          <span>{t.disagree}</span>
+          <span>{yes || t.agree}</span>
+          <span>{no || t.disagree}</span>
         </div>
       )}
       <p className={`text-xs mt-2.5 ${compact ? "text-white/85" : "text-ink-secondary"}`}>
-        {t.verdict(pctUp, total)}
+        {yes ? `${total} vote${total === 1 ? "" : "s"} so far.` : t.verdict(pctUp, total)}
       </p>
     </div>
   );
