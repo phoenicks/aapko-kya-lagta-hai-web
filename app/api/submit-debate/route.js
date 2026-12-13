@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { getSupabaseAdmin } from "@/lib/supabaseAdmin";
+import { db } from "@/lib/db";
 import { getOrCreateSessionId } from "@/lib/session";
 import { findCategory } from "@/lib/categories";
 import { makeSlug } from "@/lib/slug";
@@ -100,7 +100,7 @@ export async function POST(request) {
   }
 
   const { sessionId } = getOrCreateSessionId();
-  const admin = getSupabaseAdmin();
+  const admin = db;
 
   const { count, error: countError } = await admin
     .from("posts")

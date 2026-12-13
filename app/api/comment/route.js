@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { supabase } from "@/lib/supabaseClient";
+import { db } from "@/lib/db";
 import { getOrCreateSessionId } from "@/lib/session";
 
 export async function GET(request) {
@@ -8,7 +8,7 @@ export async function GET(request) {
     return NextResponse.json({ error: "postId is required" }, { status: 400 });
   }
 
-  const { data, error } = await supabase
+  const { data, error } = await db
     .from("comments")
     .select("id, author_name, body, created_at")
     .eq("post_id", postId)
@@ -38,7 +38,7 @@ export async function POST(request) {
   const { sessionId } = getOrCreateSessionId();
   const authorName = rawName ? rawName.slice(0, 40) : "Anonymous";
 
-  const { data, error } = await supabase
+  const { data, error } = await db
     .from("comments")
     .insert({
       post_id: postId,

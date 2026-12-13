@@ -1,7 +1,7 @@
 import { revalidatePath } from "next/cache";
 import { NextResponse } from "next/server";
 import { requireAdmin } from "@/lib/adminAuth";
-import { getSupabaseAdmin } from "@/lib/supabaseAdmin";
+import { db } from "@/lib/db";
 import { findCategory } from "@/lib/categories";
 import { makeSlug } from "@/lib/slug";
 
@@ -42,7 +42,7 @@ export async function POST(request) {
     );
   }
 
-  const admin = getSupabaseAdmin();
+  const admin = db;
   const { data, error } = await admin
     .from("posts")
     .insert({

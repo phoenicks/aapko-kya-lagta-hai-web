@@ -1,5 +1,12 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  // Self-contained server bundle (.next/standalone) for the Docker image.
+  output: "standalone",
+  experimental: {
+    // Native-ish server libraries: load from node_modules at runtime
+    // rather than bundling them into the server build.
+    serverComponentsExternalPackages: ["pg", "maxmind"],
+  },
   images: {
     // next/image refuses to render an image from any domain not listed
     // here — that's what silently broke the first Amazon Associates product

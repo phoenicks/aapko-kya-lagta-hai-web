@@ -1,4 +1,4 @@
-import { supabase } from "@/lib/supabaseClient";
+import { db } from "@/lib/db";
 import AppShell from "@/components/AppShell";
 import HomeFeed from "@/components/HomeFeed";
 import Footer from "@/components/Footer";
@@ -6,7 +6,7 @@ import Footer from "@/components/Footer";
 export const revalidate = 300; // refresh the server-rendered list every 5 minutes
 
 async function getActivePosts() {
-  const { data, error } = await supabase
+  const { data, error } = await db
     .from("posts")
     .select("id, slug, category, prompt_en, prompt_hi, image_url, up_count, down_count, created_at")
     .eq("status", "active")

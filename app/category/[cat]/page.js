@@ -1,6 +1,6 @@
 import { notFound } from "next/navigation";
 import Link from "next/link";
-import { supabase } from "@/lib/supabaseClient";
+import { db } from "@/lib/db";
 import { findCategory, CATEGORIES } from "@/lib/categories";
 import { getDigestGroups, monthLabel } from "@/lib/digest";
 import AppShell from "@/components/AppShell";
@@ -32,7 +32,7 @@ export async function generateMetadata({ params }) {
 // expressible in a single PostgREST `.order()` call, so it's done in JS
 // after one fetch rather than a second query.
 async function getPosts(categoryId) {
-  const { data } = await supabase
+  const { data } = await db
     .from("posts")
     .select("id, slug, category, prompt_en, prompt_hi, image_url, up_count, down_count, created_at")
     .eq("status", "active")

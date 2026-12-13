@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
-import { supabase } from "@/lib/supabaseClient";
+import { db } from "@/lib/db";
 import { getOrCreateSessionId } from "@/lib/session";
+import { lookupGeo } from "@/lib/geo";
 
 // Called once per page load (see components/SessionBeacon.js) purely to
 // keep a "last_seen" heartbeat for the anonymous session cookie, so the
@@ -12,18 +13,14 @@ export async function POST(request) {
 
   // Only stamp geo on the very first heartbeat for a session — it's meant
   // to answer "where did this visitor first show up from," not to be
-  // overwritten on every later page load. Sourced entirely from Vercel's
-  // own x-vercel-ip-* headers (added automatically to every request at the
-  // edge), so this needs no consent prompt and no third-party geo lookup —
-  // it's already there for the taking. All three are absent in local dev.
+  // overwritten on every later page load. Looked up from the visitor's IP
+  // in a local database (see lib/geo.js), so no third-party call and no
+  // consent prompt. Left blank when the database file isn't present.
   if (isNew) {
-    const rawCity = request.headers.get("x-vercel-ip-city");
-    payload.city = rawCity ? decodeURIComponent(rawCity) : null;
-    payload.region = request.headers.get("x-vercel-ip-country-region") || null;
-    payload.country = request.headers.get("x-vercel-ip-country") || null;
+    Object.assign(payload, await lookupGeo(request.headers));
   }
 
-  const { error } = await supabase
+  const { error } = await db
     .from("sessions")
     .upsert(payload, { onConflict: "session_id" });
 

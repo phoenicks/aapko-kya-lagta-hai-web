@@ -1,5 +1,5 @@
 import { notFound } from "next/navigation";
-import { supabase } from "@/lib/supabaseClient";
+import { db } from "@/lib/db";
 import { findCategory } from "@/lib/categories";
 import { computeVerdict } from "@/lib/verdict";
 import AppShell from "@/components/AppShell";
@@ -13,7 +13,7 @@ export const revalidate = 120;
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://aapkokyalagtahai.com";
 
 async function getPost(slug) {
-  const { data } = await supabase
+  const { data } = await db
     .from("posts")
     .select("*")
     .eq("slug", slug)
@@ -23,7 +23,7 @@ async function getPost(slug) {
 }
 
 async function getComments(postId) {
-  const { data } = await supabase
+  const { data } = await db
     .from("comments")
     .select("id, author_name, body, created_at")
     .eq("post_id", postId)
@@ -34,7 +34,7 @@ async function getComments(postId) {
 }
 
 async function getMorePosts(category, excludeId) {
-  const { data } = await supabase
+  const { data } = await db
     .from("posts")
     .select("id, slug, category, prompt_en, prompt_hi, image_url, up_count, down_count")
     .eq("status", "active")

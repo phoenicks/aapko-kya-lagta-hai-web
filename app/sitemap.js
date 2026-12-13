@@ -1,4 +1,4 @@
-import { supabase } from "@/lib/supabaseClient";
+import { db } from "@/lib/db";
 import { CATEGORIES } from "@/lib/categories";
 import { getDigestGroups } from "@/lib/digest";
 
@@ -13,7 +13,7 @@ export const revalidate = 3600;
 
 export default async function sitemap() {
   const [{ data: posts }, digestGroups] = await Promise.all([
-    supabase
+    db
       .from("posts")
       .select("slug, created_at")
       .eq("status", "active")

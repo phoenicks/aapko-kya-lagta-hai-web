@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { getSupabaseAdmin } from "@/lib/supabaseAdmin";
+import { db } from "@/lib/db";
 import { getOrCreateSessionId } from "@/lib/session";
 
 export async function POST(request) {
@@ -12,7 +12,7 @@ export async function POST(request) {
   }
 
   const { sessionId } = getOrCreateSessionId();
-  const admin = getSupabaseAdmin();
+  const admin = db;
 
   const { data, error } = await admin.rpc("cast_vote", {
     p_post_id: postId,

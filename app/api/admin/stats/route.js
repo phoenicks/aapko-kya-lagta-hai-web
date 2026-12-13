@@ -1,11 +1,11 @@
 import { NextResponse } from "next/server";
 import { requireAdmin } from "@/lib/adminAuth";
-import { getSupabaseAdmin } from "@/lib/supabaseAdmin";
+import { db } from "@/lib/db";
 
 export async function GET() {
   if (!requireAdmin()) return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
 
-  const admin = getSupabaseAdmin();
+  const admin = db;
   const since24h = new Date(Date.now() - 24 * 60 * 60 * 1000).toISOString();
 
   const [activeUsers, totalPosts, activePosts, totalVotes, totalComments] = await Promise.all([

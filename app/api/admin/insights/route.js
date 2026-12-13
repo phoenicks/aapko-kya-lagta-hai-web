@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 import { requireAdmin } from "@/lib/adminAuth";
-import { getSupabaseAdmin } from "@/lib/supabaseAdmin";
+import { db } from "@/lib/db";
 import { CATEGORIES } from "@/lib/categories";
 
 const DAYS = 30;
@@ -29,7 +29,7 @@ function buildDayList(days) {
 export async function GET() {
   if (!requireAdmin()) return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
 
-  const admin = getSupabaseAdmin();
+  const admin = db;
   const since = new Date(Date.now() - DAYS * 24 * 60 * 60 * 1000).toISOString();
 
   const [
@@ -57,12 +57,16 @@ export async function GET() {
       .eq("status", "active")
       .order("created_at", { ascending: false })
       .limit(500),
-    admin
-      .from("comments")
-      .select("post_id, posts!inner(id, slug, prompt_en, category, status)")
-      .eq("status", "visible")
-      .eq("posts.status", "active")
-      .limit(ROW_CAP),
+    admin.sql(
+      `select c.post_id,
+              json_build_object('id', p.id, 'slug', p.slug, 'prompt_en', p.prompt_en,
+                                'category', p.category, 'status', p.status) as posts
+         from comments c
+         join posts p on p.id = c.post_id
+        where c.status = 'visible' and p.status = 'active'
+        limit $1`,
+      [ROW_CAP]
+    ),
     admin.from("posts").select("id", { count: "exact", head: true }).eq("image_source", "unsplash"),
     admin.from("posts").select("id", { count: "exact", head: true }).eq("image_source", "pexels"),
   ]);

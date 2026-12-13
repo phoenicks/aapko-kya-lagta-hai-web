@@ -1,13 +1,13 @@
 import { revalidatePath } from "next/cache";
 import { NextResponse } from "next/server";
 import { requireAdmin } from "@/lib/adminAuth";
-import { getSupabaseAdmin } from "@/lib/supabaseAdmin";
+import { db } from "@/lib/db";
 import { findCategory } from "@/lib/categories";
 
 export async function GET() {
   if (!requireAdmin()) return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
 
-  const admin = getSupabaseAdmin();
+  const admin = db;
   const { data, error } = await admin
     .from("posts")
     .select(
@@ -85,7 +85,7 @@ export async function PATCH(request) {
     return NextResponse.json({ error: "Nothing to update" }, { status: 400 });
   }
 
-  const admin = getSupabaseAdmin();
+  const admin = db;
   const { data, error } = await admin
     .from("posts")
     .update(update)
@@ -109,7 +109,7 @@ export async function DELETE(request) {
   const id = request.nextUrl.searchParams.get("id");
   if (!id) return NextResponse.json({ error: "id is required" }, { status: 400 });
 
-  const admin = getSupabaseAdmin();
+  const admin = db;
   // Cascades to that post's votes and comments too (see the foreign keys in
   // supabase/schema.sql) — permanent, which is why the dashboard confirms
   // before calling this.

@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 import { requireAdmin } from "@/lib/adminAuth";
-import { getSupabaseAdmin } from "@/lib/supabaseAdmin";
+import { db } from "@/lib/db";
 import { findCategory } from "@/lib/categories";
 import { fetchImageForQuery, triggerUnsplashDownload } from "@/lib/images";
 
@@ -16,7 +16,7 @@ export async function POST(request) {
   const id = body?.id;
   if (!id) return NextResponse.json({ error: "id is required" }, { status: 400 });
 
-  const admin = getSupabaseAdmin();
+  const admin = db;
 
   const { data: existing, error: fetchError } = await admin
     .from("posts")
