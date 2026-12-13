@@ -45,7 +45,7 @@ const FAQS = [
   },
   {
     q: "Does the site track or store personal information?",
-    a: "No accounts, no name or email required, and no third-party ad or analytics trackers. See the Privacy Policy for the full details on what's collected (an anonymous session cookie, and comment text if you choose to comment).",
+    a: "No account, name or email is needed. We use a cookie and your approximate location (city, region, country), and we may use Google, Meta and affiliate partners, which set their own cookies. See the Privacy Policy for full details.",
   },
 ];
 

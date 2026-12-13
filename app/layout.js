@@ -5,6 +5,8 @@ const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://aapkokyalagtahai.co
 // Unset until AdSense (or whichever network) approves the site — see
 // components/AdSlotCard.js, which no-ops in the feed until this is set too.
 const adsenseClientId = process.env.NEXT_PUBLIC_ADSENSE_CLIENT_ID;
+// Google Analytics 4 measurement id (G-XXXXXXXXXX); no tag is loaded without it.
+const gaId = process.env.NEXT_PUBLIC_GA_ID;
 
 export const metadata = {
   metadataBase: new URL(siteUrl),
@@ -62,6 +64,14 @@ export default function RootLayout({ children }) {
     <html lang="en">
       <body className="font-sans min-h-screen">
         {children}
+        {gaId && (
+          <>
+            <Script src={`https://www.googletagmanager.com/gtag/js?id=${gaId}`} strategy="afterInteractive" />
+            <Script id="ga4" strategy="afterInteractive">
+              {`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${gaId}');`}
+            </Script>
+          </>
+        )}
         {adsenseClientId && (
           <Script
             async

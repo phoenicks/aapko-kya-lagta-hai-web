@@ -3,8 +3,8 @@ import AppShell from "@/components/AppShell";
 import Footer from "@/components/Footer";
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://aapkokyalagtahai.com";
-const CONTACT_EMAIL = "contact@aapkokyalagtahai.com";
-const LAST_UPDATED = "21 August 2026";
+const CONTACT_EMAIL = "hello@aapkokyalagtahai.com";
+const LAST_UPDATED = "13 December 2026";
 
 export const metadata = {
   title: "Privacy Policy",
@@ -38,81 +38,91 @@ export default function PrivacyPage() {
               site. There&rsquo;s no password, no profile, nothing to reset.
             </p>
 
-            <H2>What we do collect</H2>
+            <H2>What we collect</H2>
+            <ul className="list-disc pl-5 space-y-2 my-2">
+              <li>
+                <strong className="text-ink-primary">A session cookie.</strong> We set our own cookie (<code>apk_sid</code>) with a
+                random ID. It remembers your votes so they aren&rsquo;t counted twice and
+                helps us count visitors. It lasts up to a year.
+              </li>
+              <li>
+                <strong className="text-ink-primary">Approximate location.</strong> We work out your city, region and country from
+                your IP address and save them with that random ID, so we can see where our
+                audience is. We don&rsquo;t save the IP address with your votes or visits,
+                and we don&rsquo;t ask for your device&rsquo;s precise location. IP
+                Geolocation by <a href="https://db-ip.com" target="_blank" rel="noreferrer" className="text-ink-primary underline underline-offset-2">DB-IP</a>.
+              </li>
+              <li>
+                <strong className="text-ink-primary">Votes, comments and submissions.</strong> Your votes, any comment and display
+                name you post, and any debate you submit. Comments and approved debates are
+                public.
+              </li>
+              <li>
+                <strong className="text-ink-primary">Server logs.</strong> Our server may record your IP address, browser type and
+                the time of requests, for security and troubleshooting.
+              </li>
+              <li>
+                <strong className="text-ink-primary">Emails you send us.</strong> Whatever you include in them.
+              </li>
+            </ul>
+
+            <H2>Analytics</H2>
             <p>
-              <strong className="text-ink-primary">An anonymous session cookie.</strong> When
-              you first visit, we set a first-party cookie (<code>apk_sid</code>) containing a
-              random ID — not your name, email, or anything that identifies you personally.
-              It&rsquo;s used only to (a) recognize that a vote on a debate is yours, so you can
-              change your mind instead of it counting twice, and (b) show a rough
-              &ldquo;how many people are around right now&rdquo; number on our internal
-              dashboard. It lasts up to a year, and you can clear it anytime via your browser
-              settings.
-            </p>
-            <p>
-              <strong className="text-ink-primary">Comments, if you post one.</strong> The
-              comment text, and a display name if you choose to type one in — it defaults to
-              &ldquo;Anonymous&rdquo; if you don&rsquo;t. We don&rsquo;t require or ask for an
-              email address to comment. Comments are public once posted, and we can hide any
-              comment that breaks our{" "}
-              <Link href="/terms" className="text-ink-primary underline underline-offset-2">
-                Terms
-              </Link>
-              .
-            </p>
-            <p>
-              <strong className="text-ink-primary">Standard hosting logs.</strong> Like
-              essentially every website, our hosting provider automatically logs things like IP
-              address, browser type, and request timestamps for security and operational
-              purposes. We don&rsquo;t use this to build a profile of you.
-            </p>
-            <p>
-              <strong className="text-ink-primary">Anything you email us.</strong> If you write
-              to {CONTACT_EMAIL}, we&rsquo;ll have whatever you send — obviously.
+              We use Google Analytics to see how many people visit, which pages they read and
+              how they found us. It sets its own cookies and receives information about your
+              device, approximate location and activity on this site. You can block it with{" "}
+              <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noreferrer" className="text-ink-primary underline underline-offset-2">Google&rsquo;s opt-out add-on</a>.
             </p>
 
-            <H2>What we don&rsquo;t do</H2>
+            <H2>Advertising</H2>
             <p>
-              No third-party analytics or advertising trackers (no Google Analytics, no ad
-              pixels, no cross-site tracking cookies) run on the site today. We don&rsquo;t sell
-              your information, because we don&rsquo;t collect enough of it to sell. We
-              don&rsquo;t collect payment information — the site is free and has nothing to
-              buy.
+              We may show ads on the site and advertise the site elsewhere, using Google and
+              Meta services. Some of these may not be switched on yet. When they are, those
+              companies may use cookies, pixels, device identifiers, your IP address and
+              information about how you use this and other sites.
+            </p>
+            <ul className="list-disc pl-5 space-y-2 my-2">
+              <li>
+                <strong className="text-ink-primary">Google (AdSense and Google Ads).</strong> Third-party vendors, including Google,
+                use cookies to serve ads based on your previous visits to this website or
+                other websites. Google&rsquo;s advertising cookies let it and its partners
+                serve ads based on your visits to this and other sites. You can turn off
+                personalised ads in <a href="https://adssettings.google.com" target="_blank" rel="noreferrer" className="text-ink-primary underline underline-offset-2">Google Ads Settings</a>,
+                or opt out of many other vendors at <a href="https://www.aboutads.info" target="_blank" rel="noreferrer" className="text-ink-primary underline underline-offset-2">aboutads.info</a>.
+                See <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noreferrer" className="text-ink-primary underline underline-offset-2">how Google uses information from sites that use its services</a>.
+              </li>
+              <li>
+                <strong className="text-ink-primary">Meta (Facebook and Instagram).</strong> Meta tools such as the Meta Pixel may
+                record visits and actions on this site, to measure our ads and show them to
+                relevant people. You can manage this in your{" "}
+                <a href="https://accountscenter.facebook.com/ad_preferences" target="_blank" rel="noreferrer" className="text-ink-primary underline underline-offset-2">Meta ad preferences</a>,
+                and read <a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noreferrer" className="text-ink-primary underline underline-offset-2">Meta&rsquo;s Privacy Policy</a>.
+              </li>
+            </ul>
+
+            <H2>Affiliate links</H2>
+            <p>
+              Some cards link to products on Amazon or other sellers. As an Amazon Associate,
+              we earn from qualifying purchases, at no extra cost to you. When you follow such
+              a link, the seller may set its own cookies to credit the purchase to us, and its
+              own privacy policy applies.
             </p>
 
-            <H2>Images</H2>
+            <H2>Who else handles data</H2>
             <p>
-              Debate photos are sourced from Unsplash and Pexels, credited on each debate page.
-              Loading a debate page loads that image from Unsplash&rsquo;s or Pexels&rsquo;s own
-              servers, which are separate companies with their own privacy practices — see{" "}
-              <a
-                href="https://unsplash.com/privacy"
-                target="_blank"
-                rel="noreferrer"
-                className="text-ink-primary underline underline-offset-2"
-              >
-                Unsplash&rsquo;s
-              </a>{" "}
-              and{" "}
-              <a
-                href="https://www.pexels.com/privacy-policy/"
-                target="_blank"
-                rel="noreferrer"
-                className="text-ink-primary underline underline-offset-2"
-              >
-                Pexels&rsquo;s
-              </a>{" "}
-              policies if you&rsquo;re curious.
+              The site and its database run on a server we rent from Hostinger. Debate photos
+              come from Unsplash, Pexels and, for product cards, Amazon; some images load
+              straight from their servers. We share information when the law requires it. We
+              don&rsquo;t sell your personal information for money, and we don&rsquo;t collect
+              payment details.
             </p>
 
             <H2>Your choices</H2>
             <p>
-              Because we don&rsquo;t tie anything to your name or email, we usually can&rsquo;t
-              look up &ldquo;your&rdquo; data on request the way a site with accounts could. If
-              you&rsquo;d like a comment you posted removed, email us the comment text or a link
-              to it and we&rsquo;ll take it down. You can also block or clear cookies at any
-              time in your browser — the site still works, you&rsquo;ll just occasionally be
-              able to vote on the same debate more than once.
+              You can block or delete cookies in your browser. The site still works, though
+              your earlier votes may not be remembered. To ask us to access, correct or delete
+              information, or to remove a comment, email us. Because we don&rsquo;t have your
+              name, we may ask for details that help us find it.
             </p>
 
             <H2>Children</H2>

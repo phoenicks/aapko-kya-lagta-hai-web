@@ -5,6 +5,10 @@ import Footer from "@/components/Footer";
 
 export const revalidate = 300; // refresh the server-rendered list every 5 minutes
 
+export const metadata = {
+  alternates: { canonical: "/" },
+};
+
 async function getActivePosts() {
   const { data, error } = await db
     .from("posts")
@@ -26,6 +30,7 @@ export default async function HomePage() {
     return (
     <AppShell hideHeader>
       <main>
+        <h1 className="sr-only">Aapko Kya Lagta Hai — vote on daily questions in Hindi and English</h1>
         <p className="sr-only">
           Red flags, cursed rooms, fit checks, AI chaos. Swipe 👍 or 👎 and see if the internet agrees with you.
         </p>

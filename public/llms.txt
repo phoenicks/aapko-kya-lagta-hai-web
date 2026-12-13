@@ -20,7 +20,7 @@
 - [Home](https://aapkokyalagtahai.com/) — today's debates, swipeable feed
 - [FAQ](https://aapkokyalagtahai.com/faq) — how voting works, languages, data collection, in plain Q&A form
 - [About](https://aapkokyalagtahai.com/about) — what the site is and why it exists
-- [Privacy Policy](https://aapkokyalagtahai.com/privacy) — exactly what is and isn't collected (no accounts, no third-party trackers)
+- [Privacy Policy](https://aapkokyalagtahai.com/privacy) — what is collected, and how advertising and affiliate links work (no accounts needed)
 - Category pages: `https://aapkokyalagtahai.com/category/<slug>` for each category above (slugs: campus-life, streetwear, street-food, pop-culture, reels-content, startup-hustle)
 - Individual debates: `https://aapkokyalagtahai.com/debate/<slug>` — each one is a single photo + question + the current crowd verdict as a percentage, with comments
 

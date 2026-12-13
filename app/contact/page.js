@@ -3,7 +3,7 @@ import AppShell from "@/components/AppShell";
 import Footer from "@/components/Footer";
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://aapkokyalagtahai.com";
-const CONTACT_EMAIL = "contact@aapkokyalagtahai.com";
+const CONTACT_EMAIL = "hello@aapkokyalagtahai.com";
 
 export const metadata = {
   title: "Contact",
