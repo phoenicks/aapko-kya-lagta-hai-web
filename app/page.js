@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { db } from "@/lib/db";
 import { CATEGORIES } from "@/lib/categories";
-import { TOPICS, MIXED_QUESTIONS } from "@/lib/topics";
+import { TOPICS, liveQuestions, mixedQuestions } from "@/lib/topics";
 import { withCounts } from "@/lib/topicRows";
 import AppShell from "@/components/AppShell";
 import Deck from "@/components/Deck";
@@ -27,7 +27,7 @@ async function getPhotoDebates() {
 }
 
 export default async function HomePage() {
-  const [cards, photos] = await Promise.all([withCounts(MIXED_QUESTIONS), getPhotoDebates()]);
+  const [cards, photos] = await Promise.all([withCounts(mixedQuestions()), getPhotoDebates()]);
 
   return (
     <AppShell>
@@ -64,7 +64,7 @@ export default async function HomePage() {
                 <span className="e" aria-hidden="true">{t.emoji}</span>
                 <span>
                   <strong>{t.title}</strong>
-                  {t.questions.length} questions · Vote now →
+                  {liveQuestions(t).length} questions · Vote now →
                 </span>
               </Link>
             ))}

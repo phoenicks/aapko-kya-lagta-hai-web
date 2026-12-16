@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { TOPICS, findTopic, nextTopic } from "@/lib/topics";
+import { TOPICS, findTopic, liveQuestions, nextTopic } from "@/lib/topics";
 import { withCounts } from "@/lib/topicRows";
 import { computeVerdict } from "@/lib/verdict";
 import AppShell from "@/components/AppShell";
@@ -32,7 +32,7 @@ export default async function TopicPage({ params }) {
   const topic = findTopic(params.topic);
   if (!topic) notFound();
 
-  const questions = await withCounts(topic.questions);
+  const questions = await withCounts(liveQuestions(topic));
   const next = nextTopic(topic.id);
   const faq = [
     ...topic.faq,
@@ -79,6 +79,7 @@ export default async function TopicPage({ params }) {
               return (
                 <li key={q.id}>
                   <Link href={`/debate/${q.slug}`}>{q.en}</Link>
+                  {q.isNew && <span className="pill new-tag">New</span>}
                   <span lang="hi">{q.hi}</span>
                   {total > 0 && (
                     <small>

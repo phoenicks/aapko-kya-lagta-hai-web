@@ -1,11 +1,11 @@
 # Aapko Kya Lagta Hai
 
 > Aapko Kya Lagta Hai ("what do you think?") is a voting site in Hindi and
-> English. It has six topic pages with 10 questions each, and daily photo
+> English. It has six topic pages with new questions every week, and daily photo
 > debates across six categories. Visitors pick one of two choices with no
 > account required and see how the crowd is split.
 
-## Topic pages (10 questions each, live results)
+## Topic pages (new questions weekly, live results)
 - [Red Flag or Green Flag](https://aapkokyalagtahai.com/red-flag-green-flag)
 - [Would You Rather (Hindi + English)](https://aapkokyalagtahai.com/would-you-rather)
 - [This or That](https://aapkokyalagtahai.com/this-or-that)

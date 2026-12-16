@@ -1,0 +1,690 @@
+{
+ "start": "2026-12-21",
+ "perWeek": 2,
+ "topics": {
+  "red-flag-green-flag": [
+   [
+    "They remember how you take your chai",
+    "उन्हें याद रहता है कि आप चाय कैसी पीते हैं"
+   ],
+   [
+    "They post you without asking first",
+    "बिना पूछे आपकी photo post कर देते हैं"
+   ],
+   [
+    "They tell you when they are upset instead of going silent",
+    "नाराज़ हों तो चुप रहने के बजाय बता देते हैं"
+   ],
+   [
+    "They get jealous when you hang out with friends",
+    "दोस्तों के साथ घूमने पर उन्हें jealousy होती है"
+   ],
+   [
+    "They share their fries without being asked",
+    "बिना माँगे अपने fries share करते हैं"
+   ],
+   [
+    "They only text after midnight",
+    "सिर्फ़ रात 12 बजे के बाद message करते हैं"
+   ],
+   [
+    "They cheer the loudest when you win",
+    "आपकी जीत पर सबसे ज़्यादा वही खुश होते हैं"
+   ],
+   [
+    "They make jokes about you in front of others",
+    "सबके सामने आप पर मज़ाक बनाते हैं"
+   ],
+   [
+    "They admit when they don't know something",
+    "कुछ न पता हो तो मान लेते हैं"
+   ],
+   [
+    "They are still on dating apps “just to look”",
+    "“बस देखने के लिए” अभी भी dating apps पर हैं"
+   ],
+   [
+    "They ask before borrowing your charger",
+    "आपका charger लेने से पहले पूछते हैं"
+   ],
+   [
+    "They keep score of every favour",
+    "हर एहसान का हिसाब रखते हैं"
+   ],
+   [
+    "They are nice to your parents on day one",
+    "पहले ही दिन आपके parents से अच्छे से मिलते हैं"
+   ],
+   [
+    "They never split the bill, not even once",
+    "एक बार भी bill share नहीं करते"
+   ],
+   [
+    "They send you a song that reminded them of you",
+    "कोई गाना सुनकर आपको भेजते हैं"
+   ],
+   [
+    "They read your messages over your shoulder",
+    "आपके कंधे के पीछे से messages पढ़ते हैं"
+   ],
+   [
+    "They respect a “no” the first time",
+    "पहली बार में ही “ना” मान लेते हैं"
+   ],
+   [
+    "They talk badly about every ex",
+    "अपने हर ex की बुराई करते हैं"
+   ],
+   [
+    "They wait till you are inside before leaving",
+    "आपके अंदर जाने तक रुकते हैं"
+   ],
+   [
+    "They want your live location all day",
+    "पूरे दिन आपकी live location चाहिए"
+   ],
+   [
+    "They celebrate small things with you",
+    "छोटी-छोटी बातें भी आपके साथ मनाते हैं"
+   ],
+   [
+    "They are a different person in front of their friends",
+    "दोस्तों के सामने बिल्कुल बदल जाते हैं"
+   ],
+   [
+    "They say thank you to the delivery person",
+    "Delivery वाले को thank you बोलते हैं"
+   ],
+   [
+    "They expect an instant reply but take hours themselves",
+    "खुद घंटों लगाते हैं पर reply तुरंत चाहिए"
+   ]
+  ],
+  "would-you-rather": [
+   [
+    "Free Wi-Fi everywhere, or free petrol forever?",
+    "हर जगह free Wi-Fi, या ज़िंदगी भर free petrol?",
+    "📶 Wi-Fi",
+    "⛽ Petrol"
+   ],
+   [
+    "Be famous for one day, or rich for one year?",
+    "एक दिन के लिए famous, या एक साल के लिए अमीर?",
+    "🌟 Famous",
+    "💰 Rich"
+   ],
+   [
+    "Never wait in a queue, or never sit in traffic?",
+    "कभी line में न लगना, या कभी traffic में न फँसना?",
+    "🚶 No queues",
+    "🚗 No traffic"
+   ],
+   [
+    "Speak every language, or play every instrument?",
+    "हर भाषा बोलना, या हर instrument बजाना?",
+    "🗣️ Languages",
+    "🎸 Instruments"
+   ],
+   [
+    "Phone always at 100%, or data that never ends?",
+    "Phone हमेशा 100%, या कभी ख़त्म न होने वाला data?",
+    "🔋 Battery",
+    "📶 Data"
+   ],
+   [
+    "Restart college, or skip straight to your dream job?",
+    "College दोबारा, या सीधे dream job?",
+    "🎓 College",
+    "💼 Dream job"
+   ],
+   [
+    "Live by the sea, or live in the hills?",
+    "समंदर के पास रहना, या पहाड़ों में?",
+    "🌊 Sea",
+    "⛰️ Hills"
+   ],
+   [
+    "Eat only home food, or only outside food for a year?",
+    "एक साल सिर्फ़ घर का खाना, या सिर्फ़ बाहर का?",
+    "🏠 Home",
+    "🍕 Outside"
+   ],
+   [
+    "Teleport anywhere, or pause time when you want?",
+    "कहीं भी teleport, या जब चाहो time रोकना?",
+    "✨ Teleport",
+    "⏸️ Pause time"
+   ],
+   [
+    "Sing amazingly, or dance amazingly?",
+    "कमाल का गाना, या कमाल का dance?",
+    "🎤 Sing",
+    "💃 Dance"
+   ],
+   [
+    "Lose all your photos, or all your contacts?",
+    "सारी photos खोना, या सारे contacts?",
+    "🖼️ Photos",
+    "📇 Contacts"
+   ],
+   [
+    "Work 4 long days, or 6 short days?",
+    "4 लंबे दिन काम, या 6 छोटे दिन?",
+    "📅 4 long",
+    "🕒 6 short"
+   ],
+   [
+    "Know what people think of you, or never care at all?",
+    "लोग क्या सोचते हैं ये जानना, या परवाह ही न होना?",
+    "👂 Know",
+    "😌 Not care"
+   ],
+   [
+    "A big fat wedding, or that money for a world trip?",
+    "धूमधाम वाली शादी, या उन पैसों से world trip?",
+    "💒 Wedding",
+    "🌍 World trip"
+   ],
+   [
+    "Be the funniest in the room, or the smartest?",
+    "सबसे funny होना, या सबसे smart?",
+    "😂 Funniest",
+    "🧠 Smartest"
+   ],
+   [
+    "No mirrors for a month, or no music for a week?",
+    "एक महीना बिना आईने, या एक हफ़्ता बिना music?",
+    "🪞 No mirror",
+    "🔇 No music"
+   ],
+   [
+    "Always have window seat, or always have extra legroom?",
+    "हमेशा window seat, या हमेशा ज़्यादा legroom?",
+    "🪟 Window",
+    "🦵 Legroom"
+   ],
+   [
+    "Get 3 extra hours a day, or 3 extra days off a month?",
+    "रोज़ 3 घंटे extra, या महीने में 3 छुट्टी extra?",
+    "⏰ Hours",
+    "🏖️ Days off"
+   ],
+   [
+    "Cook like a chef, or fix anything like a mechanic?",
+    "Chef जैसा खाना बनाना, या mechanic जैसा सब ठीक करना?",
+    "👨‍🍳 Cook",
+    "🔧 Fix"
+   ],
+   [
+    "Relive your best day, or erase your most embarrassing one?",
+    "सबसे अच्छा दिन दोबारा, या सबसे शर्मनाक दिन मिटाना?",
+    "🔁 Relive",
+    "🧽 Erase"
+   ],
+   [
+    "One true best friend, or twenty good friends?",
+    "एक पक्का best friend, या बीस अच्छे दोस्त?",
+    "🤝 One",
+    "👯 Twenty"
+   ],
+   [
+    "No AC in summer, or no hot water in winter?",
+    "गर्मी में बिना AC, या सर्दी में बिना गर्म पानी?",
+    "🥵 No AC",
+    "🥶 No hot water"
+   ],
+   [
+    "Win every argument, or never have one?",
+    "हर बहस जीतना, या बहस ही न होना?",
+    "🏆 Win all",
+    "🕊️ None"
+   ],
+   [
+    "Gol gappe for breakfast, or ice cream for dinner?",
+    "नाश्ते में गोलगप्पे, या dinner में ice cream?",
+    "🥙 Gol gappe",
+    "🍨 Ice cream"
+   ]
+  ],
+  "this-or-that": [
+   [
+    "Train journey or flight?",
+    "Train का सफ़र या flight?",
+    "🚆 Train",
+    "✈️ Flight"
+   ],
+   [
+    "Samosa or vada pav?",
+    "Samosa या vada pav?",
+    "🥟 Samosa",
+    "🍔 Vada pav"
+   ],
+   [
+    "Reels or long videos?",
+    "Reels या लंबे videos?",
+    "📱 Reels",
+    "📺 Long videos"
+   ],
+   [
+    "Winter mornings or summer evenings?",
+    "सर्दी की सुबह या गर्मी की शाम?",
+    "🌫️ Winter",
+    "🌇 Summer"
+   ],
+   [
+    "UPI or cash?",
+    "UPI या cash?",
+    "📲 UPI",
+    "💵 Cash"
+   ],
+   [
+    "Dosa or paratha?",
+    "Dosa या paratha?",
+    "🥞 Dosa",
+    "🫓 Paratha"
+   ],
+   [
+    "Headphones or speaker?",
+    "Headphones या speaker?",
+    "🎧 Headphones",
+    "🔊 Speaker"
+   ],
+   [
+    "Gym or morning walk?",
+    "Gym या morning walk?",
+    "🏋️ Gym",
+    "🚶 Walk"
+   ],
+   [
+    "Dog person or cat person?",
+    "Dog वाले या cat वाले?",
+    "🐶 Dog",
+    "🐱 Cat"
+   ],
+   [
+    "Jeans or track pants?",
+    "Jeans या track pants?",
+    "👖 Jeans",
+    "🩳 Track pants"
+   ],
+   [
+    "Book or audiobook?",
+    "किताब या audiobook?",
+    "📖 Book",
+    "🎧 Audio"
+   ],
+   [
+    "Lassi or cold coffee?",
+    "लस्सी या cold coffee?",
+    "🥛 Lassi",
+    "🧋 Cold coffee"
+   ],
+   [
+    "Window shopping or online cart?",
+    "Window shopping या online cart?",
+    "🛍️ Mall",
+    "🛒 Online"
+   ],
+   [
+    "Comedy or thriller?",
+    "Comedy या thriller?",
+    "😂 Comedy",
+    "🔪 Thriller"
+   ],
+   [
+    "Sneakers or sandals?",
+    "Sneakers या sandals?",
+    "👟 Sneakers",
+    "🩴 Sandals"
+   ],
+   [
+    "Pani puri or bhel puri?",
+    "पानी पूरी या भेल पूरी?",
+    "🥙 Pani puri",
+    "🥗 Bhel"
+   ],
+   [
+    "Plan the trip or go with the flow?",
+    "पूरा plan या जो होगा देखेंगे?",
+    "🗺️ Plan",
+    "🌊 Flow"
+   ],
+   [
+    "Laptop or tablet?",
+    "Laptop या tablet?",
+    "💻 Laptop",
+    "📱 Tablet"
+   ],
+   [
+    "Jalebi or gulab jamun?",
+    "जलेबी या गुलाब जामुन?",
+    "🥨 Jalebi",
+    "🍡 Gulab jamun"
+   ],
+   [
+    "Rain at home or rain on the road?",
+    "घर पर बारिश या सड़क पर भीगना?",
+    "🏠 Home",
+    "🌧️ Road"
+   ],
+   [
+    "Photos or videos?",
+    "Photos या videos?",
+    "📸 Photos",
+    "🎥 Videos"
+   ],
+   [
+    "Early dinner or midnight snack?",
+    "जल्दी dinner या आधी रात का snack?",
+    "🍽️ Early",
+    "🌙 Midnight"
+   ],
+   [
+    "Gaming or bingeing?",
+    "Gaming या binge-watching?",
+    "🎮 Gaming",
+    "🍿 Binge"
+   ],
+   [
+    "Solo trip or group trip?",
+    "अकेले घूमना या group trip?",
+    "🎒 Solo",
+    "👯 Group"
+   ]
+  ],
+  "hot-takes": [
+   [
+    "Office parties are just more work",
+    "Office party भी काम ही है"
+   ],
+   [
+    "Momos are overrated",
+    "Momos को ज़्यादा ही भाव मिलता है"
+   ],
+   [
+    "Voice notes longer than a minute should not exist",
+    "एक मिनट से लंबे voice note होने ही नहीं चाहिए"
+   ],
+   [
+    "Winter is the best season, no contest",
+    "सर्दी सबसे अच्छा मौसम है, बस"
+   ],
+   [
+    "Most group chats should be muted forever",
+    "ज़्यादातर group chats हमेशा mute रहने चाहिए"
+   ],
+   [
+    "The interval ruins a good movie",
+    "Interval अच्छी फ़िल्म का मज़ा ख़राब करता है"
+   ],
+   [
+    "Home-made chai beats any tapri",
+    "घर की चाय किसी भी tapri से अच्छी है"
+   ],
+   [
+    "Saying “I'm on the way” while still at home is normal",
+    "घर पर बैठकर “रास्ते में हूँ” बोलना normal है"
+   ],
+   [
+    "Breakfast is the most skippable meal",
+    "Breakfast छोड़ना सबसे आसान है"
+   ],
+   [
+    "Influencer reviews can't be trusted",
+    "Influencers के review पर भरोसा नहीं कर सकते"
+   ],
+   [
+    "Surprise visits from relatives should need a text first",
+    "रिश्तेदारों को आने से पहले message करना चाहिए"
+   ],
+   [
+    "White sauce pasta is better than red",
+    "Red sauce से white sauce pasta अच्छा है"
+   ],
+   [
+    "Weekend plans are better cancelled",
+    "Weekend plan cancel हो जाए वही अच्छा"
+   ],
+   [
+    "Cricket gets too much attention",
+    "Cricket को ज़रूरत से ज़्यादा attention मिलता है"
+   ],
+   [
+    "Birthdays stop being special after 21",
+    "21 के बाद birthday खास नहीं रहता"
+   ],
+   [
+    "Read receipts should be switched off by everyone",
+    "सबको read receipts बंद रखने चाहिए"
+   ],
+   [
+    "Street food tastes better than five-star food",
+    "Five-star से street food ज़्यादा tasty है"
+   ],
+   [
+    "Rewatching old shows beats starting new ones",
+    "नया show शुरू करने से पुराना दोबारा देखना अच्छा"
+   ],
+   [
+    "Morning people are just showing off",
+    "सुबह जल्दी उठने वाले बस दिखावा करते हैं"
+   ],
+   [
+    "Gifts should come with the bill for exchange",
+    "Gift के साथ bill भी देना चाहिए"
+   ],
+   [
+    "Karaoke is more fun than a club",
+    "Club से ज़्यादा मज़ा karaoke में है"
+   ],
+   [
+    "Most life advice from uncles is outdated",
+    "Uncles की ज़्यादातर सलाह पुरानी हो चुकी है"
+   ],
+   [
+    "Cold food from last night is underrated",
+    "रात का ठंडा खाना underrated है"
+   ],
+   [
+    "Travel photos are more for others than for you",
+    "Travel photos अपने लिए कम, दूसरों के लिए ज़्यादा होती हैं"
+   ]
+  ],
+  "rate-my-outfit": [
+   [
+    "White sneakers with a lehenga",
+    "Lehenga के साथ white sneakers"
+   ],
+   [
+    "Sweatshirt over a collared shirt",
+    "Collar वाली shirt के ऊपर sweatshirt"
+   ],
+   [
+    "All white on Holi week",
+    "होली वाले हफ़्ते में पूरा सफ़ेद"
+   ],
+   [
+    "Tie with a t-shirt",
+    "T-shirt पर tie"
+   ],
+   [
+    "Nehru jacket with jeans",
+    "Jeans के साथ Nehru jacket"
+   ],
+   [
+    "Slippers to the office",
+    "Office में चप्पल"
+   ],
+   [
+    "Cargo pants at a wedding reception",
+    "Reception में cargo pants"
+   ],
+   [
+    "Jhumkas with a hoodie",
+    "Hoodie के साथ झुमके"
+   ],
+   [
+    "Printed shirt with printed trousers",
+    "Printed shirt के साथ printed pant"
+   ],
+   [
+    "Cap indoors all day",
+    "पूरा दिन घर के अंदर cap"
+   ],
+   [
+    "Kurta with ripped jeans",
+    "Ripped jeans के साथ कुर्ता"
+   ],
+   [
+    "Sports shoes with a suit",
+    "Suit के साथ sports shoes"
+   ],
+   [
+    "Muffler wrapped round the whole head",
+    "पूरे सिर पर लपेटा हुआ muffler"
+   ],
+   [
+    "Bindi with a business suit",
+    "Business suit के साथ बिंदी"
+   ],
+   [
+    "Shorts in December",
+    "दिसंबर में shorts"
+   ],
+   [
+    "Co-ord set to class",
+    "Class में co-ord set"
+   ],
+   [
+    "Bright neon from head to toe",
+    "सिर से पाँव तक neon"
+   ],
+   [
+    "Shawl over a gym outfit",
+    "Gym के कपड़ों पर शॉल"
+   ],
+   [
+    "Waistcoat without a shirt underneath",
+    "बिना shirt के waistcoat"
+   ],
+   [
+    "Mismatched socks on purpose",
+    "जानबूझकर अलग-अलग मोज़े"
+   ],
+   [
+    "Dupatta with a t-shirt and jeans",
+    "T-shirt और jeans पर dupatta"
+   ],
+   [
+    "Leather jacket in Mumbai",
+    "Mumbai में leather jacket"
+   ],
+   [
+    "Wearing the same fit two days in a row",
+    "लगातार दो दिन एक ही कपड़े"
+   ],
+   [
+    "Full ethnic on an ordinary Tuesday",
+    "किसी आम मंगलवार को पूरा traditional"
+   ]
+  ],
+  "debate-topics": [
+   [
+    "Should there be homework on weekends?",
+    "क्या weekend पर homework होना चाहिए?"
+   ],
+   [
+    "Is a degree still necessary to succeed?",
+    "क्या सफल होने के लिए degree ज़रूरी है?"
+   ],
+   [
+    "Should school start after 9 AM?",
+    "क्या school 9 बजे के बाद शुरू होना चाहिए?"
+   ],
+   [
+    "Is living with parents after 25 a good idea?",
+    "25 के बाद parents के साथ रहना सही है?"
+   ],
+   [
+    "Should influencers have to label every paid post?",
+    "क्या हर paid post पर label लगना चाहिए?"
+   ],
+   [
+    "Is a four-day work week realistic?",
+    "क्या चार दिन का work week मुमकिन है?"
+   ],
+   [
+    "Should public speaking be a compulsory subject?",
+    "क्या public speaking compulsory subject होनी चाहिए?"
+   ],
+   [
+    "Are hostels better than PGs?",
+    "क्या hostel PG से बेहतर है?"
+   ],
+   [
+    "Should students be allowed to use AI in projects?",
+    "क्या projects में AI use करने देना चाहिए?"
+   ],
+   [
+    "Is it fine to switch jobs every year?",
+    "हर साल job बदलना ठीक है?"
+   ],
+   [
+    "Should every college offer a gap semester?",
+    "क्या हर college में gap semester होना चाहिए?"
+   ],
+   [
+    "Are online friends real friends?",
+    "क्या online दोस्त असली दोस्त होते हैं?"
+   ],
+   [
+    "Should coaching classes be banned before class 9?",
+    "क्या 9वीं से पहले coaching बंद होनी चाहिए?"
+   ],
+   [
+    "Is a government job still the safest choice?",
+    "क्या सरकारी नौकरी अब भी सबसे safe है?"
+   ],
+   [
+    "Should sports count towards final marks?",
+    "क्या sports के marks final में जुड़ने चाहिए?"
+   ],
+   [
+    "Is splitting every bill the fair way?",
+    "हर bill आधा-आधा करना ही सही है?"
+   ],
+   [
+    "Should phones be off at the dinner table?",
+    "क्या खाने की table पर phone बंद रहने चाहिए?"
+   ],
+   [
+    "Is learning to cook a must for everyone?",
+    "क्या खाना बनाना सबको आना चाहिए?"
+   ],
+   [
+    "Should exams be replaced by projects?",
+    "क्या exam की जगह projects होने चाहिए?"
+   ],
+   [
+    "Is hustle culture doing more harm than good?",
+    "क्या hustle culture फ़ायदे से ज़्यादा नुकसान करता है?"
+   ],
+   [
+    "Should first-year students get to choose their subjects?",
+    "क्या first year में subject चुनने की आज़ादी होनी चाहिए?"
+   ],
+   [
+    "Is public transport better than owning a bike?",
+    "अपनी bike से बेहतर public transport है?"
+   ],
+   [
+    "Should internships always be paid?",
+    "क्या हर internship paid होनी चाहिए?"
+   ],
+   [
+    "Do school toppers do better in life?",
+    "क्या school toppers ज़िंदगी में आगे रहते हैं?"
+   ]
+  ]
+ }
+}
