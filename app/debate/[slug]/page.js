@@ -3,6 +3,7 @@ import { db } from "@/lib/db";
 import { findCategory } from "@/lib/categories";
 import { computeVerdict } from "@/lib/verdict";
 import { findQuestion } from "@/lib/topics";
+import { qaJsonLd } from "@/lib/qaJsonLd";
 import AppShell from "@/components/AppShell";
 import DebateVoter from "@/components/DebateVoter";
 import CommentSection from "@/components/CommentSection";
@@ -122,20 +123,9 @@ export default async function DebatePage({ params }) {
   // above — this is the structured-data pattern answer engines look for
   // when deciding what to quote for an opinion/verdict query, and it's the
   // one place the actual crowd percentage appears as literal text.
-  const qaJsonLd = total === 0 ? null : {
+  const questionJsonLd = total === 0 ? null : {
     "@context": "https://schema.org",
-    "@type": "QAPage",
-    mainEntity: {
-      "@type": "Question",
-      name: post.prompt_en,
-      text: post.prompt_hi,
-      answerCount: 1,
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: `${verdictText}, out of ${total} vote${total === 1 ? "" : "s"}.`,
-        upvoteCount: post.up_count || 0,
-      },
-    },
+    ...qaJsonLd(post, `${verdictText}, out of ${total} vote${total === 1 ? "" : "s"}.`, siteUrl),
   };
 
   return (
@@ -145,16 +135,16 @@ export default async function DebatePage({ params }) {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(discussionJsonLd) }}
       />
-      {qaJsonLd && (
+      {questionJsonLd && (
         // eslint-disable-next-line react/no-danger
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(qaJsonLd) }}
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(questionJsonLd) }}
         />
       )}
       <main className="pb-16">
         <DebateVoter post={post} shareUrl={url} />
-        <p className="max-w-md mx-auto px-4 sm:px-0 mt-2 text-center text-xs text-ink-muted">
+        <p id="verdict" className="max-w-md mx-auto px-4 sm:px-0 mt-2 text-center text-xs text-ink-muted">
           {total === 0
             ? "Be the first to judge this one."
             : `${total} ${total === 1 ? "person has" : "people have"} judged this so far — ${verdictText}.`}

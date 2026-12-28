@@ -4,6 +4,7 @@ import Image from "next/image";
 import { findCategory } from "@/lib/categories";
 import { getDigestGroups, getDigestPosts, monthLabel } from "@/lib/digest";
 import { computeVerdict } from "@/lib/verdict";
+import { qaJsonLd } from "@/lib/qaJsonLd";
 import AppShell from "@/components/AppShell";
 import Footer from "@/components/Footer";
 
@@ -53,20 +54,7 @@ export default async function DigestMonthPage({ params }) {
         "@type": "ListItem",
         position: i + 1,
         url: `${siteUrl}/debate/${post.slug}`,
-        item: {
-          "@type": "QAPage",
-          mainEntity: {
-            "@type": "Question",
-            name: post.prompt_en,
-            text: post.prompt_hi,
-            answerCount: 1,
-            acceptedAnswer: {
-              "@type": "Answer",
-              text: total === 0 ? "Not yet judged." : `${text}, out of ${total} votes.`,
-              upvoteCount: post.up_count || 0,
-            },
-          },
-        },
+        item: qaJsonLd(post, total === 0 ? "Not yet judged." : `${text}, out of ${total} votes.`, siteUrl),
       };
     }),
   };
